@@ -58,6 +58,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/certs.css">
 </head>
 <body>
 
@@ -371,6 +372,36 @@
         <div class="hero-scroll">
             <span>스크롤하여 더 보기</span>
             <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ===== 공식 위촉 · 인증 현황 (회전 카드) — 데이터는 js/certs.js ===== -->
+    <section class="certs-section" id="certs">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag">OFFICIAL APPOINTMENTS</div>
+                <h2 class="section-title">공식 위촉 · 임명 <span class="text-accent">현황</span></h2>
+                <p class="certs-sub">정부기관 · 공공기관 · 전문단체가 인정한 전문성 — 공식 위촉·임명 <span class="certs-count"><span data-cert-count></span>건</span></p>
+            </div>
+            <div class="certs-tabs" role="tablist">
+                <button class="certs-tab active" data-filter="all">전체 <span data-cert-count></span></button>
+                <button class="certs-tab" data-filter="yoo">유상건 대표노무사 <span data-cert-count="yoo"></span></button>
+                <button class="certs-tab" data-filter="shin">신혜경 노무사 <span data-cert-count="shin"></span></button>
+            </div>
+            <div class="certs-stage" id="certsStage">
+                <button class="certs-nav prev" id="certsPrev" aria-label="이전 증명서"><i class="fas fa-chevron-left"></i></button>
+                <button class="certs-nav next" id="certsNext" aria-label="다음 증명서"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="certs-caption" aria-live="polite">
+                <div class="cc-title" id="certsCapTitle"></div>
+                <div class="cc-meta" id="certsCapMeta"></div>
+            </div>
+            <div class="certs-dots" id="certsDots"></div>
+        </div>
+        <div class="cert-lightbox" id="certLightbox" role="dialog" aria-label="증명서 확대 보기">
+            <button class="lb-close" aria-label="닫기">&times;</button>
+            <img src="" alt="">
+            <div class="lb-cap"></div>
         </div>
     </section>
 
@@ -1035,6 +1066,7 @@
         </div>
     </footer>
 
+    <script src="js/certs.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
