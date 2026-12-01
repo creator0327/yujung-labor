@@ -22,7 +22,27 @@ const CERTS = [
   { img: 'yoo-13',  who: 'yoo',  start: '2023-02', title: '검찰시민위원회 위원', org: '서울고등검찰청', period: '2023.02 ~ 2025.02' },
   { img: 'yoo-02',  who: 'yoo',  start: '2023-01', title: '전문상담위원', org: '국민권익위원회', period: '2023.01 ~ 2024.12' },
   { img: 'yoo-11',  who: 'yoo',  start: '2020-11', title: '전문상담위원', org: '국민권익위원회', period: '2020.11 ~ 2020.12' },
-  { img: 'yoo-09',  who: 'yoo',  start: '2020-04', title: '서울특별시 노동권리보호관', org: '서울특별시', period: '2020.04 ~ 2022.04' }
+  { img: 'yoo-09',  who: 'yoo',  start: '2020-04', title: '서울특별시 노동권리보호관', org: '서울특별시', period: '2020.04 ~ 2022.04' },
+  { img: 'yoo-26',  who: 'yoo',  start: '2026-01', title: 'for청년멘토단 멘토', org: '서울청년센터 영등포', period: '2026.01 ~ 2026.12' },
+  { img: 'yoo-25',  who: 'yoo',  start: '2025-03', title: '직업계고 현장실습 학교 전담 노무사', org: '교육부', period: '2025.03 ~ 2026.02' },
+  { img: 'shin-15', who: 'shin', start: '2025-03', title: '직업계고 현장실습 학교 전담 노무사', org: '교육부', period: '2025.03 ~ 2026.02' },
+  { img: 'yoo-17',  who: 'yoo',  start: '2025-03', title: '동작구상공회 이사', org: '서울상공회의소', period: '2025.03 위촉' },
+  { img: 'yoo-16',  who: 'yoo',  start: '2025-02', title: '제4기 용산구 청년정책네트워크 위원', org: '서울특별시 용산구', period: '2025.02 ~ 2026.12' },
+  { img: 'yoo-18',  who: 'yoo',  start: '2024-03', title: '직업계고 현장실습 학교 전담 노무사', org: '교육부', period: '2024.03 ~ 2025.02' },
+  { img: 'shin-13', who: 'shin', start: '2024-03', title: '직업계고 현장실습 학교 전담 노무사', org: '교육부', period: '2024.03 ~ 2025.02' },
+  { img: 'yoo-23',  who: 'yoo',  start: '2023-03', title: '서울시 교육청 노동인권 강사', org: '동남권 서울특별시 노동자종합지원센터', period: '2023.03 ~ 2023.12' },
+  { img: 'shin-14', who: 'shin', start: '2023-03', title: '서울시 교육청 노동인권 강사', org: '동남권 서울특별시 노동자종합지원센터', period: '2023.03 ~ 2023.12' },
+  { img: 'yoo-20',  who: 'yoo',  start: '2022-04', title: '서울특별시 노동권리보호관', org: '서울특별시', period: '2022.04 ~ 2024.04' },
+  { img: 'shin-10', who: 'shin', start: '2022-04', title: '서울특별시 노동권리보호관', org: '서울특별시', period: '2022.04 ~ 2024.04' },
+  { img: 'shin-09', who: 'shin', start: '2022-04', title: '노동인권교육 강사', org: '동북권 서울특별시 노동자종합지원센터', period: '2022.04 ~ 2022.12' },
+  { img: 'yoo-22',  who: 'yoo',  start: '2022-03', title: '서울시 교육청 노동인권교육 강사', org: '동북권 서울특별시 노동자종합지원센터', period: '2022.03 ~ 2022.12' },
+  { img: 'yoo-21',  who: 'yoo',  start: '2022-03', title: '노동법률 상담노무사', org: '동북권 서울특별시 노동자종합지원센터', period: '2022.03 ~ 2022.12' },
+  { img: 'yoo-14',  who: 'yoo',  start: '2022-03', title: '직업계고 현장실습 학교 전담 노무사', org: '교육부', period: '2022.03 ~ 2023.02' },
+  { img: 'yoo-15',  who: 'yoo',  start: '2022-02', title: '서울특별시 마을노무사', org: '서울특별시', period: '2022.02 ~ 2024.04' },
+  { img: 'shin-11', who: 'shin', start: '2022-02', title: '서울특별시 마을노무사', org: '서울특별시', period: '2022.02 ~ 2024.04' },
+  { img: 'yoo-19',  who: 'yoo',  start: '2021-04', title: '서울시 교육청 노동인권교육 강사', org: '동북권 서울특별시 노동자종합지원센터', period: '2021.04 ~ 2021.12' },
+  { img: 'shin-12', who: 'shin', start: '2021-04', title: '직장 내 괴롭힘 판단 전문위원회 위원', org: '서울지방고용노동청 서울관악지청', period: '2021.04 ~ 2023.03' },
+  { img: 'yoo-24',  who: 'yoo',  start: '2021-01', title: '전문상담위원', org: '국민권익위원회', period: '2021.01 ~ 2022.12' }
 ];
 const CERT_WHO = { yoo: '유상건 대표노무사', shin: '신혜경 노무사' };
 
