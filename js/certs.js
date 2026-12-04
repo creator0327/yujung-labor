@@ -2,6 +2,7 @@
 // 새 증명서 추가: images/certs/ 에 사진(이름.jpg, 이름-s.jpg)을 넣고 아래 목록에 한 줄 추가하세요.
 // who: 'yoo'(유상건) / 'shin'(신혜경), start: 시작 연월(정렬용, 최신이 먼저 나옵니다)
 const CERTS = [
+  { img: 'shin-16', who: 'shin', start: '2026-12', title: '성희롱·성폭력·스토킹 고충심의위원회 위원', org: '서울지방고용노동청 서울북부지청', period: '2026.12 ~ 2027.12' },
   { img: 'shin-04', who: 'shin', start: '2026-07', title: '정보공개심의회 외부위원', org: '서울지방고용노동청 서울북부지청', period: '2026.07 ~ 2028.07' },
   { img: 'yoo-07',  who: 'yoo',  start: '2026-07', title: 'ADR·노동연구소 노무사비전실 연구위원', org: '한국공인노무사회', period: '2026.07 ~ 2026.12' },
   { img: 'yoo-08',  who: 'yoo',  start: '2026-04', title: '서울특별시 노동권리보호관', org: '서울특별시', period: '2026.04 ~ 2028.04' },
