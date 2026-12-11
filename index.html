@@ -65,6 +65,69 @@
     <!-- ===== 팝업 오버레이 ===== -->
     <div id="popup-overlay" style="display: none; position: fixed; inset: 0px; z-index: 9999; background: transparent; align-items: flex-start; justify-content: center; gap: 24px; flex-wrap: wrap; padding: 80px 24px 24px; pointer-events: none;">
 
+        <!-- ████████ 팝업 3 : 직장 내 괴롭힘 조사·판단 전문 ████████ -->
+        <div id="popup3" style="
+            background:#fff; border-radius:20px; overflow:hidden;
+            width:390px; max-width:92vw;
+            box-shadow:0 32px 80px rgba(4,10,30,0.55), 0 0 0 1px rgba(255,255,255,0.15);
+            position:relative; pointer-events:auto;
+        ">
+            <div style="background:linear-gradient(160deg, #020b2e 0%, #0a2472 45%, #1a3fa8 75%, #2255c8 100%); padding:22px 24px 18px; text-align:center; position:relative; overflow:hidden;">
+                <div style="position:absolute; inset:0; background:url('images/logo-yujung-full.png') center/55% no-repeat; opacity:0.06; filter:brightness(10); pointer-events:none;"></div>
+                <button onclick="closePopup3()" aria-label="닫기" style="position:absolute; top:12px; right:14px; z-index:2; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.22); color:#fff; width:30px; height:30px; border-radius:50%; font-size:0.9rem; cursor:pointer; display:flex; align-items:center; justify-content:center;">✕</button>
+                <div style="display:flex; align-items:center; justify-content:center; gap:9px; margin-bottom:12px; position:relative; z-index:1;">
+                    <img src="images/logo-yujung-emblem.png" alt="유정" style="height:30px; width:auto; display:block; filter:brightness(0) invert(1); opacity:0.92;">
+                    <div style="text-align:left; line-height:1.4;">
+                        <div style="font-size:0.6rem; font-weight:700; color:rgba(255,255,255,0.90); letter-spacing:0.3px;">유정노동법률사무소</div>
+                        <div style="font-size:0.48rem; color:rgba(255,255,255,0.45); letter-spacing:0.5px;">YUJUNG LABOR LAW FIRM</div>
+                    </div>
+                </div>
+                <div style="display:inline-flex; align-items:center; gap:5px; background:rgba(255,255,255,0.13); border:1px solid rgba(255,255,255,0.28); color:rgba(255,255,255,0.9); font-size:0.68rem; font-weight:600; letter-spacing:0.5px; padding:4px 13px; border-radius:20px; margin-bottom:12px; position:relative; z-index:1;">
+                    <i class="fas fa-award" style="font-size:0.62rem; color:#f5c842;"></i>
+                    고용노동부 위촉 · 직장 내 괴롭힘 판단 전문위원
+                </div>
+                <h2 style="color:#fff; font-size:1.15rem; font-weight:800; line-height:1.55; margin:0; position:relative; z-index:1;">
+                    직장 내 괴롭힘 사건,<br><span style="color:#f5c842;">판단하는 노무사</span>에게 맡기세요
+                </h2>
+            </div>
+
+            <div style="padding:16px 22px 4px;">
+                <div style="background:linear-gradient(135deg, #e8edf8 0%, #dce5f5 100%); border:1px solid #c8d4ec; border-left:3px solid #c8960c; border-radius:10px; padding:12px 14px; margin-bottom:12px;">
+                    <div style="font-size:0.8rem; font-weight:800; color:#0a2472; margin-bottom:6px;">노동청 · 서울시 · 국민권익위가 위촉한 전문가</div>
+                    <ul style="list-style:none; margin:0; padding:0; font-size:0.74rem; line-height:1.75; color:#2a3550;">
+                        <li>— 서울관악지청 <b>직장 내 괴롭힘 판단 전문위원</b> (2021~현재)</li>
+                        <li>— 서울북부지청 <b>성희롱·성폭력·스토킹 고충심의위원회</b> 위원</li>
+                        <li>— 서울특별시 <b>노동권리보호관</b> (2020~현재)</li>
+                        <li>— 국민권익위원회 <b>노동법률 전문상담위원</b></li>
+                        <li>— 대한요트협회 <b>스포츠공정위원회</b> 위원</li>
+                    </ul>
+                </div>
+
+                <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:12px;">
+                    <div style="background:#0a2472; border-radius:8px; text-align:center; padding:9px 4px; color:#fff; font-size:0.64rem; line-height:1.4;"><strong style="display:block; font-size:1.05rem; color:#f5c842;">3회 연속</strong>노동청 괴롭힘<br>판단 전문위원</div>
+                    <div style="background:#0a2472; border-radius:8px; text-align:center; padding:9px 4px; color:#fff; font-size:0.64rem; line-height:1.4;"><strong style="display:block; font-size:1.05rem; color:#f5c842;">4회 연속</strong>서울시<br>노동권리보호관</div>
+                    <div style="background:#0a2472; border-radius:8px; text-align:center; padding:9px 4px; color:#fff; font-size:0.64rem; line-height:1.4;"><strong style="display:block; font-size:1.05rem; color:#f5c842;">7개 기관</strong>노동청·서울시·<br>권익위 등 공식 위촉</div>
+                </div>
+
+                <div style="font-size:0.72rem; font-weight:700; color:#5a6785; margin-bottom:5px;">최근 조사 · 판단 사례</div>
+                <div style="height:138px; overflow:hidden; border:1px solid #dde3f0; border-radius:8px; position:relative;">
+                    <ul id="popup3-cases" style="list-style:none; margin:0; padding:0;"></ul>
+                </div>
+
+                <a href="consult.html?category=직장내괴롭힘" style="display:flex; align-items:center; justify-content:center; gap:8px; margin-top:13px; background:linear-gradient(135deg, #0a2472 0%, #1a3fa8 100%); color:#fff; text-decoration:none; padding:13px; border-radius:11px; font-size:0.9rem; font-weight:700;">
+                    <i class="fas fa-comments"></i> 괴롭힘 사건 상담 신청하기 <i class="fas fa-arrow-right" style="font-size:0.82rem;"></i>
+                </a>
+            </div>
+
+            <div style="padding:10px 24px 13px; border-top:1px solid #e8ecf5; display:flex; align-items:center; justify-content:space-between; background:#f8fafd; margin-top:15px;">
+                <label style="display:flex; align-items:center; gap:7px; font-size:0.77rem; color:#8a9ab4; cursor:pointer;">
+                    <input type="checkbox" id="popup3-hide-today" style="cursor:pointer; accent-color:#0a2472;">
+                    오늘 하루 이 창 열지 않음
+                </label>
+                <button onclick="closePopup3()" style="background:none; border:none; font-size:0.77rem; color:#8a9ab4; cursor:pointer; text-decoration:underline;">닫기</button>
+            </div>
+        </div>
+
         <!-- ████████ 팝업 2 : 가짜 3.3% 진단 ████████ -->
         <div id="popup2" style="
             background:#fff; border-radius:20px; overflow:hidden;
@@ -224,44 +287,71 @@
     </div>
 
     <script>
-        // ── 팝업 초기화: localStorage 확인 후 조건부로만 오버레이 열기 ──
+        // ── 팝업 초기화: 팝업3(괴롭힘 전문) + 팝업2(가짜 3.3%) ──
+        // 휴대폰에서는 한 번에 하나씩: 팝업3을 닫으면 팝업2가 이어서 뜸
+        const POPUP_MOBILE = window.innerWidth <= 768;
+        function popupHidden(key) {
+            const v = localStorage.getItem(key);
+            return v && new Date().getTime() < parseInt(v);
+        }
         (function() {
             const overlay = document.getElementById('popup-overlay');
             const p2 = document.getElementById('popup2');
-            const now = new Date().getTime();
+            const p3 = document.getElementById('popup3');
+            const show3 = !popupHidden('popup3_hide_until');
+            const show2 = !popupHidden('popup2_hide_until');
+            p3.style.display = show3 ? '' : 'none';
+            p2.style.display = show2 && !(POPUP_MOBILE && show3) ? '' : 'none';
+            p2.dataset.pending = (show2 && POPUP_MOBILE && show3) ? '1' : '';
+            if (show2 || show3) overlay.style.display = 'flex';
+            if (POPUP_MOBILE) overlay.style.paddingTop = '70px';
 
-            let show2 = true;
-
-            // 팝업2 오늘 하루 안보기 체크
-            const hideUntil2 = localStorage.getItem('popup2_hide_until');
-            if (hideUntil2 && now < parseInt(hideUntil2)) {
-                p2.style.display = 'none';
-                show2 = false;
-            }
-
-            // 하나라도 보여야 할 팝업이 있을 때만 오버레이 열기
-            if (show2) {
-                overlay.style.display = 'flex';
-            }
-            // 둘 다 숨겨진 경우: overlay는 display:none 유지 → 배경 안 가림
+            // 사례 목록: 메인 "조사 · 판단 실적"에서 가져와 위로 흐르게
+            document.addEventListener('DOMContentLoaded', function () {
+            const src = document.querySelectorAll('#scroll-harassment > li');
+            const ul = document.getElementById('popup3-cases');
+            const rows = [...src].slice(0, 31).map(li => {
+                const y = li.querySelector('.act-year');
+                const year = y ? y.textContent.trim() : '';
+                const text = li.textContent.replace(year, '').trim();
+                return '<li style="font-size:0.72rem; padding:6px 10px; border-bottom:1px solid #eef1f7; color:#1a2340; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;"><span style="display:inline-block; min-width:58px; color:#a77a00; font-weight:700;">' + year + '</span>' + text + '</li>';
+            }).join('');
+            ul.innerHTML = rows + rows;
+            let pos = 0;
+            setInterval(function () {
+                if (p3.style.display === 'none') return;
+                pos += 0.5;
+                if (pos >= ul.scrollHeight / 2) pos = 0;
+                ul.style.transform = 'translateY(' + (-pos) + 'px)';
+            }, 30);
+            });
         })();
 
-        // 두 팝업 모두 숨겨지면 오버레이도 닫기
         function checkAllClosed() {
             const overlay = document.getElementById('popup-overlay');
             const p2 = document.getElementById('popup2');
-            if (p2.style.display === 'none') {
+            const p3 = document.getElementById('popup3');
+            if (p2.style.display === 'none' && p3.style.display === 'none') {
                 overlay.style.display = 'none';
             }
         }
 
+        function hideToday(key) {
+            const t = new Date(); t.setHours(23,59,59,0);
+            localStorage.setItem(key, t.getTime());
+        }
+
         function closePopup2() {
+            if (document.getElementById('popup2-hide-today').checked) hideToday('popup2_hide_until');
+            document.getElementById('popup2').style.display = 'none';
+            checkAllClosed();
+        }
+
+        function closePopup3() {
+            if (document.getElementById('popup3-hide-today').checked) hideToday('popup3_hide_until');
+            document.getElementById('popup3').style.display = 'none';
             const p2 = document.getElementById('popup2');
-            if (document.getElementById('popup2-hide-today').checked) {
-                const t = new Date(); t.setHours(23,59,59,0);
-                localStorage.setItem('popup2_hide_until', t.getTime());
-            }
-            p2.style.display = 'none';
+            if (p2.dataset.pending === '1') { p2.dataset.pending = ''; p2.style.display = ''; }
             checkAllClosed();
         }
 

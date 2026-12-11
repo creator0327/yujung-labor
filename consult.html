@@ -484,5 +484,13 @@
             }
         }
     </script>
+    <script>
+        // 주소에 ?category=직장내괴롭힘 처럼 오면 상담분야 미리 선택
+        (function () {
+            const v = new URLSearchParams(location.search).get('category');
+            const sel = document.querySelector('[name="category"]');
+            if (v && sel && [...sel.options].some(o => o.value === v)) sel.value = v;
+        })();
+    </script>
 </body>
 </html>
